@@ -12,6 +12,6 @@ CLEAN: Normal Look, nothing out of the ordinary <br>
 OVERGROWN: A Tile overgrown with Plants/Moss <br>
 CRACKED: A Tile with visible Cracks <br>
 PUDDLE: Floor Tiles only; 0.1m Deep Water, 0.2m Dry Edge around a Group of connected PUDDLE Tiles <br>
-WATER: Flooded Tile, water Level is as High as the lowest Surrounding Tile <br>
+WATER: Flooded Tile, water Level is as High as the lowest Surrounding DungeonTile.height-0.2 <br>
 * height: a Float Value representing the height of the bottom of the Tile in meters. <br>
 * display: only for debugging purposes, this is how the tile is displayed when printed to a cli.
