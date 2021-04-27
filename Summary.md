@@ -1,5 +1,5 @@
 ### 1. Team Nummer, Name, Teilnehmer
--	Gruppe 4	
+-	Gruppe 3	
 -	Dungeon Genarator 
 -	Vincent Junghans, Jonathan Schnee, Oliver Leisinger
 
