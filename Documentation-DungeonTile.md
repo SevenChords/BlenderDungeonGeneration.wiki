@@ -1,5 +1,5 @@
 A Dungeon is built using a Dictionary, the tuple keys in the form of [x, y] are used to determine the position of each tile, the value for each key is an Instance of the Class DungeonTile.
-Each DungeonTile has the size of 0.5m*0.5m
+Each DungeonTile has the size of 0.5m*0.5m.<br>
 Fields of the Class DungeonTile and their meaning:
 * tileType: an Enumeration that is used to determine the type of the Tile, the following Types are used: <br>
 FLOOR: a regular Floor tile <br>
